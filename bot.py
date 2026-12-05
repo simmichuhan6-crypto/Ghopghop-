@@ -269,9 +269,9 @@ def build_entities_with_custom_emojis(text: str) -> Tuple[str, List[MessageEntit
     return final_text, entities
 
 # ==================== BOT CONFIGURATION ====================
-BOT_TOKEN = '8257388327:AAEGBO9tQ3BVEzmkBOWZ91Md5gIvd4LR5wc'
-OWNER_ID = 7622071677
-HIT_LOG_GROUP_ID = -1002553955578  # Will be overridden from hitlog_config.json if exists
+BOT_TOKEN = '9277555121:AAEuxR6bnP9gDGo4H-Y26VBrRVvPlbv42zw'
+OWNER_ID = 8794716905
+HIT_LOG_GROUP_ID = -1005678754602  # Will be overridden from hitlog_config.json if exists
 HIT_LOG_CONFIG_FILE = 'hitlog_config.json'
 
 def _load_hit_log_group():
